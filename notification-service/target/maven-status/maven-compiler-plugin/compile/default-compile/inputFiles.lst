@@ -1,0 +1,10 @@
+D:\TechTorque-2025\Notification_Service\notification-service\src\main\java\com\techtorque\notification_service\config\GatewayHeaderFilter.java
+D:\TechTorque-2025\Notification_Service\notification-service\src\main\java\com\techtorque\notification_service\config\SecurityConfig.java
+D:\TechTorque-2025\Notification_Service\notification-service\src\main\java\com\techtorque\notification_service\controller\NotificationController.java
+D:\TechTorque-2025\Notification_Service\notification-service\src\main\java\com\techtorque\notification_service\dto\NotificationRequest.java
+D:\TechTorque-2025\Notification_Service\notification-service\src\main\java\com\techtorque\notification_service\dto\NotificationResponse.java
+D:\TechTorque-2025\Notification_Service\notification-service\src\main\java\com\techtorque\notification_service\model\Notification.java
+D:\TechTorque-2025\Notification_Service\notification-service\src\main\java\com\techtorque\notification_service\NotificationServiceApplication.java
+D:\TechTorque-2025\Notification_Service\notification-service\src\main\java\com\techtorque\notification_service\repository\NotificationRepository.java
+D:\TechTorque-2025\Notification_Service\notification-service\src\main\java\com\techtorque\notification_service\service\EmailService.java
+D:\TechTorque-2025\Notification_Service\notification-service\src\main\java\com\techtorque\notification_service\service\NotificationService.java
